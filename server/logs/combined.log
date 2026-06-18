@@ -1,0 +1,8 @@
+{
+"level":"warn",
+"message":"Failed authentication attempt",
+"email":"student@campus.edu",
+"status":"unauthorized",
+"system":"campusconnect-core",
+"timestamp":"2026-06-18 21:48:12"
+}
